@@ -22,4 +22,7 @@ public class CommonPage {
 		return driver.getTitle();
 	}
 
+	public static String getPageUrl(WebDriver driver) {
+		return driver.getCurrentUrl();
+	}
 }

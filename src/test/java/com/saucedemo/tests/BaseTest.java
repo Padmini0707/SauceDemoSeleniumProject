@@ -3,11 +3,13 @@ package com.saucedemo.tests;
 import org.openqa.selenium.WebDriver;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
+import org.testng.annotations.BeforeSuite;
 
 import com.aventstack.extentreports.ExtentReports;
 import com.aventstack.extentreports.ExtentTest;
 import com.saucedemo.config.DriverFactory;
 import com.saucedemo.pages.CartPage;
+import com.saucedemo.pages.CheckOutPage;
 import com.saucedemo.pages.LoginPage;
 import com.saucedemo.pages.SearchPage;
 import com.saucedemo.utils.ConfigReader;
@@ -16,12 +18,15 @@ import com.saucedemo.utils.ExtentReporter;
 public class BaseTest {
 	
 	ThreadLocal<WebDriver> tdriver=new ThreadLocal<>();
+	ThreadLocal<ExtentReports> report=new ThreadLocal<>();
+	ThreadLocal<ExtentTest> tests=new ThreadLocal<>();
 	WebDriver driver=null;
-	ExtentReports reports=null;
-	ExtentTest test=null;
+	protected ExtentReports reports=null;
+	protected ExtentTest test=null;
 	LoginPage loginpage=null;
 	SearchPage searchpage=null;
 	CartPage cartpage=null;
+	CheckOutPage checkout=null;
 	
 	
 	public void setUpDriver(WebDriver driver) {
@@ -31,10 +36,24 @@ public class BaseTest {
 	public WebDriver getDriver() {
 		return tdriver.get();
 	}
-	//@BeforeSuite
-	public void setUpPrerequest() {
-		reports=ExtentReporter.intializeReport();
+	
+	
+	public void setUpReport(ExtentReports reports) {
+		report.set(reports);
 	}
+	
+	public ExtentReports getReport() {
+		return report.get();
+	}
+	
+	public void setUpTest(ExtentTest test) {
+		tests.set(test);
+	}
+	
+	public ExtentTest getTest() {
+		return tests.get();
+	}
+	
 	
 	
 	@BeforeClass
@@ -50,14 +69,17 @@ public class BaseTest {
 		loginpage=new LoginPage(getDriver());
 		searchpage=new SearchPage(getDriver());
 		cartpage=new CartPage(getDriver());
+		checkout=new CheckOutPage(getDriver());
 	}
 	
 	@AfterClass
 	public void tearDown() {
+		getDriver().quit();
 		tdriver.remove();
 		loginpage=null;
 		searchpage=null;
 		cartpage=null;
+		checkout=null;
 	}
 	
 	
@@ -65,8 +87,10 @@ public class BaseTest {
 	public void tearPostrequest() {
 		test.assignAuthor(System.getProperty("user.name"));
 		test.assignDevice(System.getProperty("os.name"));
-		reports.flush();
+		getReport().flush();
 	}
+	
+	
 	
 
 }

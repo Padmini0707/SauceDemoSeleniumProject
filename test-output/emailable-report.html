@@ -8,21 +8,61 @@
 <body>
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
-<tr><th colspan="8">ParalleTestuite</th></tr>
-<tr><td><a href="#t0">RegressionTest2</a></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">18,968</td><td></td><td></td></tr>
-<tr class="stripe"><td><a href="#t1">RegressionTest</a></td><td class="num">6</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">59,760</td><td></td><td></td></tr>
-<tr><th>Total</th><th class="num">8</th><th class="num">0</th><th class="num">0</th><th class="num">0</th><th class="num">78,728</th><th colspan="2"></th></tr>
+<tr><th colspan="8">RegressionTestuite</th></tr>
+<tr><td><a href="#t0">CartTest</a></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">17,263</td><td></td><td></td></tr>
+<tr class="stripe"><td><a href="#t1">SystemTest</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num attn">2</td><td class="num">13,894</td><td></td><td></td></tr>
+<tr><td><a href="#t2">LoginTest</a></td><td class="num">6</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">55,760</td><td></td><td></td></tr>
+<tr><th>Total</th><th class="num">9</th><th class="num">0</th><th class="num">0</th><th class="num attn">2</th><th class="num">86,917</th><th colspan="2"></th></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">ParalleTestuite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">RegressionTest2 &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">com.saucedemo.tests.CartTest</td><td><a href="#m0">addItemToCart</a></td><td rowspan="2">1772088508706</td><td rowspan="2">2184</td></tr><tr class="passedeven"><td><a href="#m1">addItemToCart</a></td></tr></tbody>
-<tbody id="t1"><tr><th colspan="4">RegressionTest &#8212; passed</th></tr><tr class="passedeven"><td rowspan="6">com.saucedemo.tests.LoginTest</td><td><a href="#m2">logintoApplication</a></td><td rowspan="6">1772088505869</td><td rowspan="6">1971</td></tr><tr class="passedeven"><td><a href="#m3">logintoApplication</a></td></tr><tr class="passedeven"><td><a href="#m4">logintoApplication</a></td></tr><tr class="passedeven"><td><a href="#m5">logintoApplication</a></td></tr><tr class="passedeven"><td><a href="#m6">logintoApplication</a></td></tr><tr class="passedeven"><td><a href="#m7">logintoApplication</a></td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">RegressionTestuite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">CartTest &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">com.saucedemo.tests.CartTest</td><td><a href="#m0">addItemToCart</a></td><td rowspan="2">1772117443548</td><td rowspan="2">3620</td></tr><tr class="passedeven"><td><a href="#m1">addItemToCart</a></td></tr></tbody>
+<tbody id="t1"><tr><th colspan="4">SystemTest &#8212; failed</th></tr><tr class="failedeven"><td rowspan="2">com.saucedemo.tests.SystemTest</td><td><a href="#m2">EndToEndTest</a></td><td rowspan="1">1772117457405</td><td rowspan="1">2136</td></tr><tr class="failedeven"><td><a href="#m3">negativeOrderPlaceTestcase</a></td><td rowspan="1">1772117460614</td><td rowspan="1">1540</td></tr><tr><th colspan="4">SystemTest &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">com.saucedemo.tests.SystemTest</td><td><a href="#m4">EndToEndTest</a></td><td rowspan="1">1772117453443</td><td rowspan="1">2972</td></tr></tbody>
+<tbody id="t2"><tr><th colspan="4">LoginTest &#8212; passed</th></tr><tr class="passedeven"><td rowspan="6">com.saucedemo.tests.LoginTest</td><td><a href="#m5">logintoApplication</a></td><td rowspan="6">1772117446279</td><td rowspan="6">11607</td></tr><tr class="passedeven"><td><a href="#m6">logintoApplication</a></td></tr><tr class="passedeven"><td><a href="#m7">logintoApplication</a></td></tr><tr class="passedeven"><td><a href="#m8">logintoApplication</a></td></tr><tr class="passedeven"><td><a href="#m9">logintoApplication</a></td></tr><tr class="passedeven"><td><a href="#m10">logintoApplication</a></td></tr></tbody>
 </table>
-<h2>RegressionTest2</h2><h3 id="m0">com.saucedemo.tests.CartTest#addItemToCart</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th></tr><tr class="param stripe"><td>standard_user</td><td>secret_sauce</td><td>Price (low to high)</td><td>Sauce Labs Fleece Jacket</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m1">com.saucedemo.tests.CartTest#addItemToCart</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th></tr><tr class="param stripe"><td>standard_user</td><td>secret_sauce</td><td>Price (low to high)</td><td>Sauce Labs Backpack</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h2>RegressionTest</h2><h3 id="m2">com.saucedemo.tests.LoginTest#logintoApplication</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>standard_user</td><td>secret_sauce</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m3">com.saucedemo.tests.LoginTest#logintoApplication</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>performance_glitch_user</td><td>secret_sauce</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m4">com.saucedemo.tests.LoginTest#logintoApplication</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>problem_user</td><td>secret_sauce</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m5">com.saucedemo.tests.LoginTest#logintoApplication</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>locked_out_user</td><td>secret_sauce</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m6">com.saucedemo.tests.LoginTest#logintoApplication</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>visual_user</td><td></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m7">com.saucedemo.tests.LoginTest#logintoApplication</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td></td><td>secret_sauce</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>CartTest</h2><h3 id="m0">com.saucedemo.tests.CartTest#addItemToCart</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th></tr><tr class="param stripe"><td>standard_user</td><td>secret_sauce</td><td>Price (low to high)</td><td>Sauce Labs Backpack</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.saucedemo.tests.CartTest#addItemToCart</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th></tr><tr class="param stripe"><td>standard_user</td><td>secret_sauce</td><td>Price (low to high)</td><td>Sauce Labs Fleece Jacket</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>SystemTest</h2><h3 id="m2">com.saucedemo.tests.SystemTest#EndToEndTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th><th>Parameter #5</th><th>Parameter #6</th></tr><tr class="param stripe"><td>error_user</td><td>secret_sauce</td><td>Sauce Labs Bolt T-Shirt</td><td>Abhishek</td><td></td><td>15435</td></tr><tr><th colspan="6">Exception</th></tr><tr><td colspan="6"><div class="stacktrace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;tag name&quot;,&quot;selector&quot;:&quot;h3&quot;}
+  (Session info: chrome=145.0.7632.117)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.34.0&apos;, revision: &apos;707dcb4246*&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e52d30ba42415c4ffa8f5b368f62b899, findElement {using=tag name, value=h3}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\padmini\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60992}, goog:processID: 7760, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60992/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e52d30ba42415c4ffa8f5b368f62b899
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+	at com.saucedemo.pages.CheckOutPage.checkforErrorMsg(CheckOutPage.java:52)
+	at com.saucedemo.pages.CheckOutPage.checkErrorPresence(CheckOutPage.java:56)
+	at com.saucedemo.tests.SystemTest.EndToEndTest(SystemTest.java:57)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 18 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">com.saucedemo.tests.SystemTest#negativeOrderPlaceTestcase</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th><th>Parameter #5</th><th>Parameter #6</th></tr><tr class="param stripe"><td>standard_user</td><td>secret_sauce</td><td>Sauce Labs Backpack</td><td>Naveen</td><td>M</td><td>45673</td></tr><tr><th colspan="6">Exception</th></tr><tr><td colspan="6"><div class="stacktrace">java.lang.AssertionError: User able to place order without item did not expect [Thank you for your order!] but found [Thank you for your order!]
+	at com.saucedemo.tests.SystemTest.negativeOrderPlaceTestcase(SystemTest.java:99)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.saucedemo.tests.SystemTest#EndToEndTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th><th>Parameter #5</th><th>Parameter #6</th></tr><tr class="param stripe"><td>standard_user</td><td>secret_sauce</td><td>Sauce Labs Backpack</td><td>Naveen</td><td>M</td><td>45673</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>LoginTest</h2><h3 id="m5">com.saucedemo.tests.LoginTest#logintoApplication</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>locked_out_user</td><td>secret_sauce</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">com.saucedemo.tests.LoginTest#logintoApplication</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>performance_glitch_user</td><td>secret_sauce</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.saucedemo.tests.LoginTest#logintoApplication</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>standard_user</td><td>secret_sauce</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">com.saucedemo.tests.LoginTest#logintoApplication</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>problem_user</td><td>secret_sauce</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">com.saucedemo.tests.LoginTest#logintoApplication</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td></td><td>secret_sauce</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">com.saucedemo.tests.LoginTest#logintoApplication</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>visual_user</td><td></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>

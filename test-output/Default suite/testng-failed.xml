@@ -3,13 +3,15 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.saucedemo.tests.LoginTest">
+      <class name="com.saucedemo.tests.SystemTest">
         <methods>
           <include name="setupBrowser"/>
+          <include name="negativeOrderPlaceTestcase" invocation-numbers="0"/>
+          <include name="logout"/>
           <include name="tearDown"/>
-          <include name="logintoApplication" invocation-numbers="4 5"/>
+          <include name="EndToEndTest" invocation-numbers="1"/>
         </methods>
-      </class> <!-- com.saucedemo.tests.LoginTest -->
+      </class> <!-- com.saucedemo.tests.SystemTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

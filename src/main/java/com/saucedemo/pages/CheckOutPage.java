@@ -6,6 +6,8 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 
+import com.saucedemo.utils.WebDriverWaitsUtils;
+
 public class CheckOutPage {
 
 	WebDriver driver;
@@ -50,14 +52,24 @@ public class CheckOutPage {
 		return driver.findElement(errormsg).getText();
 	}
 	
+	public boolean checkErrorPresence() {
+		if(checkforErrorMsg()!=null)
+			return true;
+		return false;
+	}
+	
 	//replace All to replcae non numeric characters
 	
 	public Double getNumbers(String value) {
-		value.replaceAll("[^0-9.]", value);
+		value=value.replaceAll("[^0-9.]", "");
+		//System.out.println(value);
 		return Double.parseDouble(value);
 		
 	}
-	
+	//check for item present before checkout
+	public int checkforItemBeforeCheckout() {
+		return driver.findElements(eachitemPrices).size();
+	}
 	
 	//calculate the totalprice
 	public double calculateItemPrice() {
@@ -77,6 +89,7 @@ public class CheckOutPage {
 	
 	//click on finish button
 	public void clickOnFinish() {
+		WebDriverWaitsUtils.ScrollandClick(driver,finish);
 		CommonPage.clicks(driver, finish);
 	}
 	
