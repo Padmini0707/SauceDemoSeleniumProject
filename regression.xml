@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="ParalleTestuite"  parallel="tests" thread-count="2">
+  <test name="RegressionTest">
+    <classes>
+      <class name="com.saucedemo.tests.LoginTest"/>
+    </classes>
+  </test> <!-- RegressionTest -->
+  
+   <test name="RegressionTest2">
+    <classes>
+      <class name="com.saucedemo.tests.CartTest"/>
+    </classes>
+  </test> <!-- RegressionTest -->
+</suite> <!-- ParalleTestuite -->
