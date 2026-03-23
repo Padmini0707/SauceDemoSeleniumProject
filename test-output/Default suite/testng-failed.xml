@@ -5,11 +5,10 @@
     <classes>
       <class name="com.saucedemo.tests.SystemTest">
         <methods>
-          <include name="setupBrowser"/>
           <include name="negativeOrderPlaceTestcase" invocation-numbers="0"/>
+          <include name="setupBrowser"/>
           <include name="logout"/>
           <include name="tearDown"/>
-          <include name="EndToEndTest" invocation-numbers="1"/>
         </methods>
       </class> <!-- com.saucedemo.tests.SystemTest -->
     </classes>

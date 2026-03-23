@@ -1,0 +1,2 @@
+cd H:\Selenium_Project\Padmini_Selenium_Workspace\SaucedemoProject
+docker-compose up

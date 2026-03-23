@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="63.126" tests="13" errors="0" skipped="2" failures="2">
+  <properties>
+    <property name="isHeadless" value="true"/>
+    <property name="java.specification.version" value="21"/>
+    <property name="webdriver.chrome.driver" value="C:\Users\padmini\.cache\selenium\chromedriver\win64\146.0.7680.153\chromedriver.exe"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="H:\Selenium_Project\Padmini_Selenium_Workspace\SaucedemoProject\target\test-classes;H:\Selenium_Project\Padmini_Selenium_Workspace\SaucedemoProject\target\classes;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-java\4.34.0\selenium-java-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-api\4.34.0\selenium-api-4.34.0.jar;C:\Users\padmini\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.34.0\selenium-chrome-driver-4.34.0.jar;C:\Users\padmini\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.34.0\selenium-chromium-driver-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-json\4.34.0\selenium-json-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.34.0\selenium-manager-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v136\4.34.0\selenium-devtools-v136-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.34.0\selenium-devtools-v137-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.34.0\selenium-devtools-v138-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.34.0\selenium-edge-driver-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.34.0\selenium-firefox-driver-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-http\4.34.0\selenium-http-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.34.0\selenium-ie-driver-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.34.0\selenium-remote-driver-4.34.0.jar;C:\Users\padmini\.m2\repository\com\google\guava\guava\33.4.8-jre\guava-33.4.8-jre.jar;C:\Users\padmini\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\padmini\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\padmini\.m2\repository\com\google\errorprone\error_prone_annotations\2.36.0\error_prone_annotations-2.36.0.jar;C:\Users\padmini\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-api\1.51.0\opentelemetry-api-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-context\1.51.0\opentelemetry-context-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.51.0\opentelemetry-exporter-logging-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.51.0\opentelemetry-sdk-common-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.51.0\opentelemetry-sdk-extension-autoconfigure-spi-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.51.0\opentelemetry-sdk-extension-autoconfigure-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.51.0\opentelemetry-sdk-trace-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.51.0\opentelemetry-sdk-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.51.0\opentelemetry-sdk-metrics-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.51.0\opentelemetry-sdk-logs-1.51.0.jar;C:\Users\padmini\.m2\repository\net\bytebuddy\byte-buddy\1.17.6\byte-buddy-1.17.6.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-os\4.34.0\selenium-os-4.34.0.jar;C:\Users\padmini\.m2\repository\org\apache\commons\commons-exec\1.5.0\commons-exec-1.5.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.34.0\selenium-safari-driver-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-support\4.34.0\selenium-support-4.34.0.jar;C:\Users\padmini\.m2\repository\org\testng\testng\7.7.0\testng-7.7.0.jar;C:\Users\padmini\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\padmini\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\padmini\.m2\repository\org\webjars\jquery\3.6.1\jquery-3.6.1.jar;C:\Users\padmini\.m2\repository\org\apache\poi\poi\5.4.0\poi-5.4.0.jar;C:\Users\padmini\.m2\repository\commons-codec\commons-codec\1.17.1\commons-codec-1.17.1.jar;C:\Users\padmini\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\padmini\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\padmini\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\padmini\.m2\repository\org\apache\poi\poi-ooxml\5.2.3\poi-ooxml-5.2.3.jar;C:\Users\padmini\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.3\poi-ooxml-lite-5.2.3.jar;C:\Users\padmini\.m2\repository\org\apache\xmlbeans\xmlbeans\5.1.1\xmlbeans-5.1.1.jar;C:\Users\padmini\.m2\repository\com\github\virtuald\curvesapi\1.07\curvesapi-1.07.jar;C:\Users\padmini\.m2\repository\org\apache\poi\poi-scratchpad\5.4.0\poi-scratchpad-5.4.0.jar;C:\Users\padmini\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\padmini\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\padmini\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\padmini\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\padmini\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\padmini\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\padmini\.m2\repository\org\apache\commons\commons-compress\1.27.1\commons-compress-1.27.1.jar;C:\Users\padmini\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar;C:\Users\padmini\.m2\repository\commons-io\commons-io\2.19.0\commons-io-2.19.0.jar;C:\Users\padmini\.m2\repository\org\apache\logging\log4j\log4j-core\2.22.1\log4j-core-2.22.1.jar;C:\Users\padmini\.m2\repository\org\apache\logging\log4j\log4j-api\2.22.1\log4j-api-2.22.1.jar;C:\Users\padmini\.m2\repository\io\github\bonigarcia\webdrivermanager\5.9.2\webdrivermanager-5.9.2.jar;C:\Users\padmini\.m2\repository\com\github\docker-java\docker-java\3.4.0\docker-java-3.4.0.jar;C:\Users\padmini\.m2\repository\com\github\docker-java\docker-java-core\3.4.0\docker-java-core-3.4.0.jar;C:\Users\padmini\.m2\repository\com\github\docker-java\docker-java-api\3.4.0\docker-java-api-3.4.0.jar;C:\Users\padmini\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\padmini\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\padmini\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\padmini\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\padmini\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.4.0\docker-java-transport-httpclient5-3.4.0.jar;C:\Users\padmini\.m2\repository\com\github\docker-java\docker-java-transport\3.4.0\docker-java-transport-3.4.0.jar;C:\Users\padmini\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\padmini\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\padmini\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\padmini\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\padmini\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Users\padmini\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\padmini\AppData\Local\Temp\surefire13107458602090106280\surefirebooter-20260323164404884_3.jar C:\Users\padmini\AppData\Local\Temp\surefire13107458602090106280 2026-03-23T16-44-04_499-jvmRun1 surefire-20260323164404884_1tmp surefire_0-20260323164404884_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="H:\Selenium_Project\Padmini_Selenium_Workspace\SaucedemoProject\target\test-classes;H:\Selenium_Project\Padmini_Selenium_Workspace\SaucedemoProject\target\classes;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-java\4.34.0\selenium-java-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-api\4.34.0\selenium-api-4.34.0.jar;C:\Users\padmini\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.34.0\selenium-chrome-driver-4.34.0.jar;C:\Users\padmini\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.34.0\selenium-chromium-driver-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-json\4.34.0\selenium-json-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.34.0\selenium-manager-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v136\4.34.0\selenium-devtools-v136-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.34.0\selenium-devtools-v137-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.34.0\selenium-devtools-v138-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.34.0\selenium-edge-driver-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.34.0\selenium-firefox-driver-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-http\4.34.0\selenium-http-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.34.0\selenium-ie-driver-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.34.0\selenium-remote-driver-4.34.0.jar;C:\Users\padmini\.m2\repository\com\google\guava\guava\33.4.8-jre\guava-33.4.8-jre.jar;C:\Users\padmini\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\padmini\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\padmini\.m2\repository\com\google\errorprone\error_prone_annotations\2.36.0\error_prone_annotations-2.36.0.jar;C:\Users\padmini\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-api\1.51.0\opentelemetry-api-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-context\1.51.0\opentelemetry-context-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.51.0\opentelemetry-exporter-logging-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.51.0\opentelemetry-sdk-common-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.51.0\opentelemetry-sdk-extension-autoconfigure-spi-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.51.0\opentelemetry-sdk-extension-autoconfigure-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.51.0\opentelemetry-sdk-trace-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.51.0\opentelemetry-sdk-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.51.0\opentelemetry-sdk-metrics-1.51.0.jar;C:\Users\padmini\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.51.0\opentelemetry-sdk-logs-1.51.0.jar;C:\Users\padmini\.m2\repository\net\bytebuddy\byte-buddy\1.17.6\byte-buddy-1.17.6.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-os\4.34.0\selenium-os-4.34.0.jar;C:\Users\padmini\.m2\repository\org\apache\commons\commons-exec\1.5.0\commons-exec-1.5.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.34.0\selenium-safari-driver-4.34.0.jar;C:\Users\padmini\.m2\repository\org\seleniumhq\selenium\selenium-support\4.34.0\selenium-support-4.34.0.jar;C:\Users\padmini\.m2\repository\org\testng\testng\7.7.0\testng-7.7.0.jar;C:\Users\padmini\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\padmini\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\padmini\.m2\repository\org\webjars\jquery\3.6.1\jquery-3.6.1.jar;C:\Users\padmini\.m2\repository\org\apache\poi\poi\5.4.0\poi-5.4.0.jar;C:\Users\padmini\.m2\repository\commons-codec\commons-codec\1.17.1\commons-codec-1.17.1.jar;C:\Users\padmini\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\padmini\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\padmini\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\padmini\.m2\repository\org\apache\poi\poi-ooxml\5.2.3\poi-ooxml-5.2.3.jar;C:\Users\padmini\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.3\poi-ooxml-lite-5.2.3.jar;C:\Users\padmini\.m2\repository\org\apache\xmlbeans\xmlbeans\5.1.1\xmlbeans-5.1.1.jar;C:\Users\padmini\.m2\repository\com\github\virtuald\curvesapi\1.07\curvesapi-1.07.jar;C:\Users\padmini\.m2\repository\org\apache\poi\poi-scratchpad\5.4.0\poi-scratchpad-5.4.0.jar;C:\Users\padmini\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\padmini\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\padmini\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\padmini\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\padmini\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\padmini\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\padmini\.m2\repository\org\apache\commons\commons-compress\1.27.1\commons-compress-1.27.1.jar;C:\Users\padmini\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar;C:\Users\padmini\.m2\repository\commons-io\commons-io\2.19.0\commons-io-2.19.0.jar;C:\Users\padmini\.m2\repository\org\apache\logging\log4j\log4j-core\2.22.1\log4j-core-2.22.1.jar;C:\Users\padmini\.m2\repository\org\apache\logging\log4j\log4j-api\2.22.1\log4j-api-2.22.1.jar;C:\Users\padmini\.m2\repository\io\github\bonigarcia\webdrivermanager\5.9.2\webdrivermanager-5.9.2.jar;C:\Users\padmini\.m2\repository\com\github\docker-java\docker-java\3.4.0\docker-java-3.4.0.jar;C:\Users\padmini\.m2\repository\com\github\docker-java\docker-java-core\3.4.0\docker-java-core-3.4.0.jar;C:\Users\padmini\.m2\repository\com\github\docker-java\docker-java-api\3.4.0\docker-java-api-3.4.0.jar;C:\Users\padmini\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\padmini\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\padmini\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\padmini\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\padmini\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.4.0\docker-java-transport-httpclient5-3.4.0.jar;C:\Users\padmini\.m2\repository\com\github\docker-java\docker-java-transport\3.4.0\docker-java-transport-3.4.0.jar;C:\Users\padmini\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\padmini\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\padmini\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\padmini\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\padmini\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\padmini"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-01-21"/>
+    <property name="java.home" value="C:\Users\padmini\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529\jre"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="H:\Selenium_Project\Padmini_Selenium_Workspace\SaucedemoProject"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="isLambdaTest" value="flase"/>
+    <property name="surefire.real.class.path" value="C:\Users\padmini\AppData\Local\Temp\surefire13107458602090106280\surefirebooter-20260323164404884_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.6+7-LTS"/>
+    <property name="user.name" value="padmini"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="browser" value="chrome"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.6+7"/>
+    <property name="localRepository" value="C:\Users\padmini\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\padmini\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.6"/>
+    <property name="user.dir" value="H:\Selenium_Project\Padmini_Selenium_Workspace\SaucedemoProject"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Users\padmini\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529\jre\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:/Users/padmini/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529/jre/bin/server;C:/Users/padmini/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529/jre/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\nodejs\;C:\Users\padmini\AppData\Local\Android\Sdk\platform-tools;C:\Users\padmini\AppData\Local\Android\Sdk\tools;C:\Users\padmini\AppData\Local\Android\Sdk\tools\bin;F:\SeleniumMavenLocal\apache-maven-3.9.11-bin\apache-maven-3.9.11\bin;C:\Program Files\Git\cmd;F:\ChromeDriver;;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\padmini\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\PyCharm 2023.1.3\bin;;C:\Program Files\JetBrains\PyCharm Community Edition 2023.3.2\bin;;C:\Program Files\Java\jdk-24\bin;C:\Users\padmini\AppData\Roaming\npm;C:\Users\padmini\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\padmini\Desktop;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.6+7-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="logintoApplication[standard_user, secret_sauce](1)" classname="com.saucedemo.tests.LoginTest" time="2.4">
+    <system-out><![CDATA[2026-03-23 16:44:15 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - Driver intialized..
+2026-03-23 16:44:15 [TestNG-tests-2] INFO  com.saucedemo.tests.CartTest - Driver intialized..
+2026-03-23 16:44:17 [TestNG-tests-2] INFO  com.saucedemo.tests.CartTest - SauceDemo Application launched
+2026-03-23 16:44:17 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - SauceDemo Application launched
+Testcase Level AbstractProcessor(mediaResolverPath=null, usingNaturalConf=true, keepLastRetryOnly=false)
+Testcase Level AbstractProcessor(mediaResolverPath=null, usingNaturalConf=true, keepLastRetryOnly=false)
+LoginPage Test
+2026-03-23 16:44:21 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - User is tring to logging in
+2026-03-23 16:44:21 [TestNG-tests-2] INFO  com.saucedemo.tests.CartTest - Login success for userstandard_userand secret_sauce
+2026-03-23 16:44:21 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - Login success for the user standard_userand secret_sauce
+2026-03-23 16:44:21 [TestNG-tests-2] INFO  com.saucedemo.tests.CartTest - Items Arraged: Price (low to high)
+Sauce Labs Backpack
+2026-03-23 16:44:21 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - Login Test Case Passed
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Mar 23, 2026 4:44:15 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 23, 2026 4:44:15 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 23, 2026 4:44:15 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Mar 23, 2026 4:44:15 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="logintoApplication[locked_out_user, secret_sauce](2)" classname="com.saucedemo.tests.LoginTest" time="0.743">
+    <system-out><![CDATA[Testcase Level AbstractProcessor(mediaResolverPath=null, usingNaturalConf=true, keepLastRetryOnly=false)
+2026-03-23 16:44:33 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - Check for Login with username and password: locked_out_userand secret_sauce
+2026-03-23 16:44:33 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - Login Test Case Passed
+]]></system-out>
+  </testcase>
+  <testcase name="logintoApplication[problem_user, secret_sauce](3)" classname="com.saucedemo.tests.LoginTest" time="4.248">
+    <system-out><![CDATA[2026-03-23 16:44:37 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - Login Test Case Passed
+]]></system-out>
+  </testcase>
+  <testcase name="logintoApplication[performance_glitch_user, secret_sauce](4)" classname="com.saucedemo.tests.LoginTest" time="2.881">
+    <system-out><![CDATA[2026-03-23 16:44:45 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - Login Test Case Passed
+]]></system-out>
+  </testcase>
+  <testcase name="logintoApplication[, secret_sauce](5)" classname="com.saucedemo.tests.LoginTest" time="11.023">
+    <system-out><![CDATA[2026-03-23 16:44:56 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - Check for Login with username and password: and secret_sauce
+2026-03-23 16:44:57 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - Login Test Case Passed
+]]></system-out>
+  </testcase>
+  <testcase name="logintoApplication[visual_user, ](6)" classname="com.saucedemo.tests.LoginTest" time="10.774">
+    <system-out><![CDATA[Testcase Level AbstractProcessor(mediaResolverPath=null, usingNaturalConf=true, keepLastRetryOnly=false)
+LoginPage Test
+2026-03-23 16:44:57 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - User is tring to logging in
+2026-03-23 16:45:07 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - Check for Login with username and password: visual_userand 
+2026-03-23 16:45:07 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - Login Test Case Passed
+]]></system-out>
+  </testcase>
+  <testcase name="addItemToCart[standard_user, secret_sauce, Price (low to high), Sauce Labs Backpack](1)" classname="com.saucedemo.tests.CartTest" time="1.57">
+    <system-out><![CDATA[Testcase Level AbstractProcessor(mediaResolverPath=null, usingNaturalConf=true, keepLastRetryOnly=false)
+2026-03-23 16:44:21 [TestNG-tests-2] INFO  com.saucedemo.tests.CartTest - Sauce Labs Backpack Added to cart
+LoginPage Test
+2026-03-23 16:44:22 [TestNG-tests-2] INFO  com.saucedemo.tests.CartTest - Sauce Labs Backpack Reoved from cart
+2026-03-23 16:44:22 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - User is tring to logging in
+]]></system-out>
+  </testcase>
+  <testcase name="addItemToCart[standard_user, secret_sauce, Price (low to high), Sauce Labs Fleece Jacket](2)" classname="com.saucedemo.tests.CartTest" time="1.958">
+    <system-out><![CDATA[Testcase Level AbstractProcessor(mediaResolverPath=null, usingNaturalConf=true, keepLastRetryOnly=false)
+2026-03-23 16:44:23 [TestNG-tests-2] INFO  com.saucedemo.tests.CartTest - Login success for userstandard_userand secret_sauce
+2026-03-23 16:44:23 [TestNG-tests-2] INFO  com.saucedemo.tests.CartTest - Items Arraged: Price (low to high)
+Sauce Labs Fleece Jacket
+2026-03-23 16:44:24 [TestNG-tests-2] INFO  com.saucedemo.tests.CartTest - Sauce Labs Fleece Jacket Added to cart
+2026-03-23 16:44:24 [TestNG-tests-2] INFO  com.saucedemo.tests.CartTest - Sauce Labs Fleece Jacket Reoved from cart
+]]></system-out>
+  </testcase>
+  <testcase name="EndToEndTest[standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673](1)" classname="com.saucedemo.tests.SystemTest" time="2.158">
+    <system-out><![CDATA[2026-03-23 16:44:28 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - Driver intialized..
+2026-03-23 16:44:29 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - SauceDemo Application launched
+Testcase Level AbstractProcessor(mediaResolverPath=null, usingNaturalConf=true, keepLastRetryOnly=false)
+2026-03-23 16:44:30 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - Login success for userstandard_userand secret_sauce
+Sauce Labs Backpack
+2026-03-23 16:44:30 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - Sauce Labs Backpack Added to cart
+2026-03-23 16:44:30 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - user navigated to checkout page
+2026-03-23 16:44:30 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - User able to checkout the page
+2026-03-23 16:44:31 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - Checkout Successful and user able to place the order
+]]></system-out>
+    <system-err><![CDATA[Mar 23, 2026 4:44:28 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 23, 2026 4:44:28 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.34.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="EndToEndTest[error_user, secret_sauce, Sauce Labs Bolt T-Shirt, Abhishek, , 15435](2)" classname="com.saucedemo.tests.SystemTest" time="0.0">
+    <skipped message="no such element: Unable to locate element: {&quot;method&quot;:&quot;tag name&quot;,&quot;selector&quot;:&quot;h3&quot;}&#10;  (Session info: chrome=146.0.7680.153)&#10;For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception&#10;Build info: version: &apos;4.34.0&apos;, revision: &apos;707dcb4246*&apos;&#10;System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Command: [6587ba7324f83ecb740cb003d78a79a6, findElement {value=h3, using=tag name}]&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.153, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\padmini\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61382}, goog:processID: 12224, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61382/devtoo..., se:cdpVersion: 146.0.7680.153, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 6587ba7324f83ecb740cb003d78a79a6"/>
+    <system-out><![CDATA[Testcase Level AbstractProcessor(mediaResolverPath=null, usingNaturalConf=true, keepLastRetryOnly=false)
+LoginPage Test
+2026-03-23 16:44:34 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - Login success for usererror_userand secret_sauce
+Sauce Labs Bolt T-Shirt
+2026-03-23 16:44:35 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - Sauce Labs Bolt T-Shirt Added to cart
+2026-03-23 16:44:35 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - User is tring to logging in
+2026-03-23 16:44:35 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - Login success for the user problem_userand secret_sauce
+2026-03-23 16:44:35 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - user navigated to checkout page
+2026-03-23 16:44:36 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - User able to checkout the page
+]]></system-out>
+  </testcase>
+  <testcase name="EndToEndTest[error_user, secret_sauce, Sauce Labs Bolt T-Shirt, Abhishek, , 15435](3)" classname="com.saucedemo.tests.SystemTest" time="2.858">
+    <failure message="no such element: Unable to locate element: {&quot;method&quot;:&quot;tag name&quot;,&quot;selector&quot;:&quot;h3&quot;}&#10;  (Session info: chrome=146.0.7680.153)&#10;For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception&#10;Build info: version: &apos;4.34.0&apos;, revision: &apos;707dcb4246*&apos;&#10;System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Command: [6587ba7324f83ecb740cb003d78a79a6, findElement {value=h3, using=tag name}]&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.153, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\padmini\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61382}, goog:processID: 12224, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61382/devtoo..., se:cdpVersion: 146.0.7680.153, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 6587ba7324f83ecb740cb003d78a79a6" type="org.openqa.selenium.NoSuchElementException"><![CDATA[org.openqa.selenium.NoSuchElementException: 
+no such element: Unable to locate element: {"method":"tag name","selector":"h3"}
+  (Session info: chrome=146.0.7680.153)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6587ba7324f83ecb740cb003d78a79a6, findElement {value=h3, using=tag name}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.153, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\padmini\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61382}, goog:processID: 12224, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61382/devtoo..., se:cdpVersion: 146.0.7680.153, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6587ba7324f83ecb740cb003d78a79a6
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+	at com.saucedemo.pages.CheckOutPage.checkforErrorMsg(CheckOutPage.java:52)
+	at com.saucedemo.pages.CheckOutPage.checkErrorPresence(CheckOutPage.java:56)
+	at com.saucedemo.tests.SystemTest.EndToEndTest(SystemTest.java:73)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:829)
+	at org.testng.TestRunner.run(TestRunner.java:602)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:475)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+]]></failure>
+    <system-out><![CDATA[Testcase Level AbstractProcessor(mediaResolverPath=null, usingNaturalConf=true, keepLastRetryOnly=false)
+LoginPage Test
+2026-03-23 16:44:40 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - Login success for usererror_userand secret_sauce
+Sauce Labs Bolt T-Shirt
+2026-03-23 16:44:40 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - Sauce Labs Bolt T-Shirt Added to cart
+2026-03-23 16:44:40 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - user navigated to checkout page
+2026-03-23 16:44:41 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - User able to checkout the page
+H:\Selenium_Project\Padmini_Selenium_Workspace\SaucedemoProject\screenshots\EndToEndTest_20260382160344.png
+]]></system-out>
+  </testcase>
+  <testcase name="negativeOrderPlaceTestcase[standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673](1)" classname="com.saucedemo.tests.SystemTest" time="0.0">
+    <skipped message="User able to place order without item did not expect [Thank you for your order!] but found [Thank you for your order!]"/>
+    <system-out><![CDATA[Testcase Level AbstractProcessor(mediaResolverPath=null, usingNaturalConf=true, keepLastRetryOnly=false)
+Adhoc Test
+2026-03-23 16:44:43 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - Login success for userstandard_userand secret_sauce
+2026-03-23 16:44:44 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - User clicked on cart icon without adding item to cart
+2026-03-23 16:44:44 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - User able to proceed to personal details section
+2026-03-23 16:44:44 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - User is tring to logging in
+2026-03-23 16:44:44 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - Login success for the user performance_glitch_userand secret_sauce
+]]></system-out>
+  </testcase>
+  <testcase name="negativeOrderPlaceTestcase[standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673](2)" classname="com.saucedemo.tests.SystemTest" time="1.973">
+    <failure message="User able to place order without item did not expect [Thank you for your order!] but found [Thank you for your order!]" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: User able to place order without item did not expect [Thank you for your order!] but found [Thank you for your order!]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failEquals(Assert.java:1417)
+	at org.testng.Assert.assertNotEqualsImpl(Assert.java:156)
+	at org.testng.Assert.assertNotEquals(Assert.java:2033)
+	at com.saucedemo.tests.SystemTest.negativeOrderPlaceTestcase(SystemTest.java:128)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:829)
+	at org.testng.TestRunner.run(TestRunner.java:602)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:475)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+]]></failure>
+    <system-out><![CDATA[Testcase Level AbstractProcessor(mediaResolverPath=null, usingNaturalConf=true, keepLastRetryOnly=false)
+LoginPage Test
+Adhoc Test
+2026-03-23 16:44:46 [TestNG-tests-1] INFO  com.saucedemo.tests.LoginTest - User is tring to logging in
+2026-03-23 16:44:46 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - Login success for userstandard_userand secret_sauce
+2026-03-23 16:44:46 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - User clicked on cart icon without adding item to cart
+2026-03-23 16:44:47 [TestNG-tests-2] INFO  com.saucedemo.tests.SystemTest - User able to proceed to personal details section
+H:\Selenium_Project\Padmini_Selenium_Workspace\SaucedemoProject\screenshots\negativeOrderPlaceTestcase_20260382160344.png
+]]></system-out>
+  </testcase>
+</testsuite>

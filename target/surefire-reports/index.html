@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 2 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-RegressionTestuite" class="navigator-link">
+              <span class="suite-name border-failed">RegressionTestuite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-RegressionTestuite" class="navigator-link ">
+                    <span>H:\Selenium_Project\Padmini_Selenium_Workspace\SaucedemoProject\regression.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-RegressionTestuite" class="navigator-link ">
+                    <span class="test-stats">3 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-RegressionTestuite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-RegressionTestuite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-RegressionTestuite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-RegressionTestuite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-RegressionTestuite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">13 methods, 2 failed,  2 skipped,  9 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-RegressionTestuite" class="hide-methods failed suite-RegressionTestuite"> (hide)</a> <!-- hide-methods failed suite-RegressionTestuite -->
+                      <a href="#" panel-name="suite-RegressionTestuite" class="show-methods failed suite-RegressionTestuite"> (show)</a> <!-- show-methods failed suite-RegressionTestuite -->
+                    </span>
+                    <div class="method-list-content failed suite-RegressionTestuite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RegressionTestuite" title="com.saucedemo.tests.SystemTest" class="method navigator-link" hash-for-method="EndToEndTest(error_user, secret_sauce, Sauce Labs Bolt T-Shirt, Abhishek, , 15435)">EndToEndTest(error_user, secret_sauce, Sauce Labs Bolt T-Shirt, Abhishek, , 15435)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RegressionTestuite" title="com.saucedemo.tests.SystemTest" class="method navigator-link" hash-for-method="negativeOrderPlaceTestcase(standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673)">negativeOrderPlaceTestcase(standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-RegressionTestuite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title skipped">Retried methods</span>
+                    <span class="show-or-hide-methods skipped">
+                      <a href="#" panel-name="suite-RegressionTestuite" class="hide-methods skipped suite-RegressionTestuite"> (hide)</a> <!-- hide-methods skipped suite-RegressionTestuite -->
+                      <a href="#" panel-name="suite-RegressionTestuite" class="show-methods skipped suite-RegressionTestuite"> (show)</a> <!-- show-methods skipped suite-RegressionTestuite -->
+                    </span>
+                    <div class="method-list-content skipped suite-RegressionTestuite">
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-RegressionTestuite" title="com.saucedemo.tests.SystemTest" class="method navigator-link" hash-for-method="EndToEndTest(error_user, secret_sauce, Sauce Labs Bolt T-Shirt, Abhishek, , 15435)">EndToEndTest(error_user, secret_sauce, Sauce Labs Bolt T-Shirt, Abhishek, , 15435)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-RegressionTestuite" title="com.saucedemo.tests.SystemTest" class="method navigator-link" hash-for-method="negativeOrderPlaceTestcase(standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673)">negativeOrderPlaceTestcase(standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content skipped suite-RegressionTestuite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-RegressionTestuite" class="hide-methods passed suite-RegressionTestuite"> (hide)</a> <!-- hide-methods passed suite-RegressionTestuite -->
+                      <a href="#" panel-name="suite-RegressionTestuite" class="show-methods passed suite-RegressionTestuite"> (show)</a> <!-- show-methods passed suite-RegressionTestuite -->
+                    </span>
+                    <div class="method-list-content passed suite-RegressionTestuite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RegressionTestuite" title="com.saucedemo.tests.SystemTest" class="method navigator-link" hash-for-method="EndToEndTest(standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673)">EndToEndTest(standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RegressionTestuite" title="com.saucedemo.tests.CartTest" class="method navigator-link" hash-for-method="addItemToCart(standard_user, secret_sauce, Price (low to high), Sauce Labs Fleece Jacket)">addItemToCart(standard_user, secret_sauce, Price (low to high), Sauce Labs Fleece Jacket)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RegressionTestuite" title="com.saucedemo.tests.CartTest" class="method navigator-link" hash-for-method="addItemToCart(standard_user, secret_sauce, Price (low to high), Sauce Labs Backpack)">addItemToCart(standard_user, secret_sauce, Price (low to high), Sauce Labs Backpack)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RegressionTestuite" title="com.saucedemo.tests.LoginTest" class="method navigator-link" hash-for-method="logintoApplication(visual_user, )">logintoApplication(visual_user, )</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RegressionTestuite" title="com.saucedemo.tests.LoginTest" class="method navigator-link" hash-for-method="logintoApplication(, secret_sauce)">logintoApplication(, secret_sauce)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RegressionTestuite" title="com.saucedemo.tests.LoginTest" class="method navigator-link" hash-for-method="logintoApplication(locked_out_user, secret_sauce)">logintoApplication(locked_out_user, secret_sauce)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RegressionTestuite" title="com.saucedemo.tests.LoginTest" class="method navigator-link" hash-for-method="logintoApplication(performance_glitch_user, secret_sauce)">logintoApplication(performance_glitch_user, secret_sauce)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RegressionTestuite" title="com.saucedemo.tests.LoginTest" class="method navigator-link" hash-for-method="logintoApplication(standard_user, secret_sauce)">logintoApplication(standard_user, secret_sauce)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-RegressionTestuite" title="com.saucedemo.tests.LoginTest" class="method navigator-link" hash-for-method="logintoApplication(problem_user, secret_sauce)">logintoApplication(problem_user, secret_sauce)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-RegressionTestuite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-RegressionTestuite" class="panel RegressionTestuite">
+          <div class="suite-RegressionTestuite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.saucedemo.tests.SystemTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="EndToEndTest(error_user, secret_sauce, Sauce Labs Bolt T-Shirt, Abhishek, , 15435)">
+                  </a> <!-- EndToEndTest(error_user, secret_sauce, Sauce Labs Bolt T-Shirt, Abhishek, , 15435) -->
+                  <span class="method-name">EndToEndTest</span>
+                  <span class="parameters">(error_user,secret_sauce,Sauce Labs Bolt T-Shirt,Abhishek,,15435)</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;tag name&quot;,&quot;selector&quot;:&quot;h3&quot;}
+  (Session info: chrome=146.0.7680.153)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.34.0&apos;, revision: &apos;707dcb4246*&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6587ba7324f83ecb740cb003d78a79a6, findElement {value=h3, using=tag name}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.153, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\padmini\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61382}, goog:processID: 12224, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61382/devtoo..., se:cdpVersion: 146.0.7680.153, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6587ba7324f83ecb740cb003d78a79a6
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+	at com.saucedemo.pages.CheckOutPage.checkforErrorMsg(CheckOutPage.java:52)
+	at com.saucedemo.pages.CheckOutPage.checkErrorPresence(CheckOutPage.java:56)
+	at com.saucedemo.tests.SystemTest.EndToEndTest(SystemTest.java:73)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 18 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="negativeOrderPlaceTestcase(standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673)">
+                  </a> <!-- negativeOrderPlaceTestcase(standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673) -->
+                  <span class="method-name">negativeOrderPlaceTestcase</span>
+                  <span class="parameters">(standard_user,secret_sauce,Sauce Labs Backpack,Naveen,M,45673)</span>
+                  <div class="stack-trace">java.lang.AssertionError: User able to place order without item did not expect [Thank you for your order!] but found [Thank you for your order!]
+	at com.saucedemo.tests.SystemTest.negativeOrderPlaceTestcase(SystemTest.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-RegressionTestuite-class-failed -->
+          <div class="suite-RegressionTestuite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">com.saucedemo.tests.SystemTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="EndToEndTest(error_user, secret_sauce, Sauce Labs Bolt T-Shirt, Abhishek, , 15435)">
+                  </a> <!-- EndToEndTest(error_user, secret_sauce, Sauce Labs Bolt T-Shirt, Abhishek, , 15435) -->
+                  <span class="method-name">EndToEndTest</span>
+                  <span class="parameters">(error_user,secret_sauce,Sauce Labs Bolt T-Shirt,Abhishek,,15435)</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;tag name&quot;,&quot;selector&quot;:&quot;h3&quot;}
+  (Session info: chrome=146.0.7680.153)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.34.0&apos;, revision: &apos;707dcb4246*&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6587ba7324f83ecb740cb003d78a79a6, findElement {value=h3, using=tag name}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.153, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\padmini\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61382}, goog:processID: 12224, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61382/devtoo..., se:cdpVersion: 146.0.7680.153, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6587ba7324f83ecb740cb003d78a79a6
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+	at com.saucedemo.pages.CheckOutPage.checkforErrorMsg(CheckOutPage.java:52)
+	at com.saucedemo.pages.CheckOutPage.checkErrorPresence(CheckOutPage.java:56)
+	at com.saucedemo.tests.SystemTest.EndToEndTest(SystemTest.java:73)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 18 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="negativeOrderPlaceTestcase(standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673)">
+                  </a> <!-- negativeOrderPlaceTestcase(standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673) -->
+                  <span class="method-name">negativeOrderPlaceTestcase</span>
+                  <span class="parameters">(standard_user,secret_sauce,Sauce Labs Backpack,Naveen,M,45673)</span>
+                  <div class="stack-trace">java.lang.AssertionError: User able to place order without item did not expect [Thank you for your order!] but found [Thank you for your order!]
+	at com.saucedemo.tests.SystemTest.negativeOrderPlaceTestcase(SystemTest.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-RegressionTestuite-class-skipped -->
+          <div class="suite-RegressionTestuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.saucedemo.tests.SystemTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="EndToEndTest(standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673)">
+                  </a> <!-- EndToEndTest(standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673) -->
+                  <span class="method-name">EndToEndTest</span>
+                  <span class="parameters">(standard_user,secret_sauce,Sauce Labs Backpack,Naveen,M,45673)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-RegressionTestuite-class-passed -->
+          <div class="suite-RegressionTestuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.saucedemo.tests.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="logintoApplication(visual_user, )">
+                  </a> <!-- logintoApplication(visual_user, ) -->
+                  <span class="method-name">logintoApplication</span>
+                  <span class="parameters">(visual_user,)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="logintoApplication(, secret_sauce)">
+                  </a> <!-- logintoApplication(, secret_sauce) -->
+                  <span class="method-name">logintoApplication</span>
+                  <span class="parameters">(,secret_sauce)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="logintoApplication(locked_out_user, secret_sauce)">
+                  </a> <!-- logintoApplication(locked_out_user, secret_sauce) -->
+                  <span class="method-name">logintoApplication</span>
+                  <span class="parameters">(locked_out_user,secret_sauce)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="logintoApplication(performance_glitch_user, secret_sauce)">
+                  </a> <!-- logintoApplication(performance_glitch_user, secret_sauce) -->
+                  <span class="method-name">logintoApplication</span>
+                  <span class="parameters">(performance_glitch_user,secret_sauce)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="logintoApplication(standard_user, secret_sauce)">
+                  </a> <!-- logintoApplication(standard_user, secret_sauce) -->
+                  <span class="method-name">logintoApplication</span>
+                  <span class="parameters">(standard_user,secret_sauce)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="logintoApplication(problem_user, secret_sauce)">
+                  </a> <!-- logintoApplication(problem_user, secret_sauce) -->
+                  <span class="method-name">logintoApplication</span>
+                  <span class="parameters">(problem_user,secret_sauce)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-RegressionTestuite-class-passed -->
+          <div class="suite-RegressionTestuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.saucedemo.tests.CartTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addItemToCart(standard_user, secret_sauce, Price (low to high), Sauce Labs Fleece Jacket)">
+                  </a> <!-- addItemToCart(standard_user, secret_sauce, Price (low to high), Sauce Labs Fleece Jacket) -->
+                  <span class="method-name">addItemToCart</span>
+                  <span class="parameters">(standard_user,secret_sauce,Price (low to high),Sauce Labs Fleece Jacket)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="addItemToCart(standard_user, secret_sauce, Price (low to high), Sauce Labs Backpack)">
+                  </a> <!-- addItemToCart(standard_user, secret_sauce, Price (low to high), Sauce Labs Backpack) -->
+                  <span class="method-name">addItemToCart</span>
+                  <span class="parameters">(standard_user,secret_sauce,Price (low to high),Sauce Labs Backpack)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-RegressionTestuite-class-passed -->
+        </div> <!-- panel RegressionTestuite -->
+        <div panel-name="test-xml-RegressionTestuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">H:\Selenium_Project\Padmini_Selenium_Workspace\SaucedemoProject\regression.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite thread-count=&quot;2&quot; parallel=&quot;tests&quot; name=&quot;RegressionTestuite&quot; verbose=&quot;0&quot;&gt;
+  &lt;parameter name=&quot;execution&quot; value=&quot;local&quot;/&gt;
+  &lt;parameter name=&quot;isHeadless&quot; value=&quot;true&quot;/&gt;
+  &lt;parameter name=&quot;browser&quot; value=&quot;chrome&quot;/&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;com.saucedemo.listners.ResultListner&quot;/&gt;
+    &lt;listener class-name=&quot;com.saucedemo.listners.RetryTransform&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;2&quot; parallel=&quot;tests&quot; name=&quot;LoginTest&quot; verbose=&quot;0&quot;&gt;
+    &lt;parameter name=&quot;browser&quot; value=&quot;chrome&quot;/&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.saucedemo.tests.LoginTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- LoginTest --&gt;
+  &lt;test thread-count=&quot;2&quot; parallel=&quot;tests&quot; name=&quot;CartTest&quot; verbose=&quot;0&quot;&gt;
+    &lt;parameter name=&quot;browser&quot; value=&quot;chrome&quot;/&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.saucedemo.tests.CartTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- CartTest --&gt;
+  &lt;test thread-count=&quot;2&quot; parallel=&quot;tests&quot; name=&quot;SystemTest&quot; verbose=&quot;0&quot;&gt;
+    &lt;parameter name=&quot;browser&quot; value=&quot;chrome&quot;/&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.saucedemo.tests.SystemTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- SystemTest --&gt;
+&lt;/suite&gt; &lt;!-- RegressionTestuite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-RegressionTestuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for RegressionTestuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">LoginTest (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">CartTest (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">SystemTest (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-RegressionTestuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for RegressionTestuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-RegressionTestuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for RegressionTestuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_RegressionTestuite');
+function tableData_RegressionTestuite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(13);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'logintoApplication')
+data.setCell(0, 2, 'com.saucedemo.tests.LoginTest')
+data.setCell(0, 3, 11619);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'logintoApplication')
+data.setCell(1, 2, 'com.saucedemo.tests.LoginTest')
+data.setCell(1, 3, 11367);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'logintoApplication')
+data.setCell(2, 2, 'com.saucedemo.tests.LoginTest')
+data.setCell(2, 3, 10767);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'logintoApplication')
+data.setCell(3, 2, 'com.saucedemo.tests.LoginTest')
+data.setCell(3, 3, 8058);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'EndToEndTest')
+data.setCell(4, 2, 'com.saucedemo.tests.SystemTest')
+data.setCell(4, 3, 4769);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'logintoApplication')
+data.setCell(5, 2, 'com.saucedemo.tests.LoginTest')
+data.setCell(5, 3, 4230);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'addItemToCart')
+data.setCell(6, 2, 'com.saucedemo.tests.CartTest')
+data.setCell(6, 3, 3983);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'EndToEndTest')
+data.setCell(7, 2, 'com.saucedemo.tests.SystemTest')
+data.setCell(7, 3, 2709);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'logintoApplication')
+data.setCell(8, 2, 'com.saucedemo.tests.LoginTest')
+data.setCell(8, 3, 2388);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'EndToEndTest')
+data.setCell(9, 2, 'com.saucedemo.tests.SystemTest')
+data.setCell(9, 3, 2157);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'negativeOrderPlaceTestcase')
+data.setCell(10, 2, 'com.saucedemo.tests.SystemTest')
+data.setCell(10, 3, 2112);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'addItemToCart')
+data.setCell(11, 2, 'com.saucedemo.tests.CartTest')
+data.setCell(11, 3, 1958);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'negativeOrderPlaceTestcase')
+data.setCell(12, 2, 'com.saucedemo.tests.SystemTest')
+data.setCell(12, 3, 1779);
+window.suiteTableData['RegressionTestuite']= { tableData: data, tableDiv: 'times-div-RegressionTestuite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-RegressionTestuite">
+              </div> <!-- times-div-RegressionTestuite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-RegressionTestuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for RegressionTestuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-RegressionTestuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-RegressionTestuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.saucedemo.tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setupBrowser(local, chrome, true)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.saucedemo.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setupBrowser(local, chrome, true)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.saucedemo.tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">logintoApplication(standard_user, secret_sauce)</span>
+                <span class="method-start">11852 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.saucedemo.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">addItemToCart(standard_user, secret_sauce, Price (low to high), Sauce Labs Backpack)</span>
+                <span class="method-start">11852 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.saucedemo.tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">logintoApplication(locked_out_user, secret_sauce)</span>
+                <span class="method-start">14255 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.saucedemo.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">addItemToCart(standard_user, secret_sauce, Price (low to high), Sauce Labs Fleece Jacket)</span>
+                <span class="method-start">15837 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">17799 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.saucedemo.tests.SystemTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setupBrowser(local, chrome, true)</span>
+                <span class="method-start">18094 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">EndToEndTest(standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673)</span>
+                <span class="method-start">21984 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">logout</span>
+                <span class="method-start">24143 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">EndToEndTest(error_user, secret_sauce, Sauce Labs Bolt T-Shirt, Abhishek, , 15435)</span>
+                <span class="method-start">25161 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.saucedemo.tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">logintoApplication(problem_user, secret_sauce)</span>
+                <span class="method-start">25877 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.saucedemo.tests.SystemTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">logout</span>
+                <span class="method-start">29937 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.saucedemo.tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">logintoApplication(performance_glitch_user, secret_sauce)</span>
+                <span class="method-start">30110 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.saucedemo.tests.SystemTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">EndToEndTest(error_user, secret_sauce, Sauce Labs Bolt T-Shirt, Abhishek, , 15435)</span>
+                <span class="method-start">31441 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">logout</span>
+                <span class="method-start">34294 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">negativeOrderPlaceTestcase(standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673)</span>
+                <span class="method-start">35294 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">logout</span>
+                <span class="method-start">37408 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.saucedemo.tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">logintoApplication(, secret_sauce)</span>
+                <span class="method-start">38172 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.saucedemo.tests.SystemTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">negativeOrderPlaceTestcase(standard_user, secret_sauce, Sauce Labs Backpack, Naveen, M, 45673)</span>
+                <span class="method-start">38520 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">logout</span>
+                <span class="method-start">40486 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">41601 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.saucedemo.tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">logintoApplication(visual_user, )</span>
+                <span class="method-start">49541 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">60315 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

@@ -1,20 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<suite name="RegressionTestuite"  parallel="tests" thread-count="2">
+<suite name="RegressionTestuite" parallel="tests" thread-count="2">
+
+<listeners>
+<listener  class-name="com.saucedemo.listners.ResultListner"/>
+<listener  class-name="com.saucedemo.listners.RetryTransform"/>
+</listeners>
+
+<test name="DockerSetUp">
+    <classes>
+      <class name="com.saucedemo.tests.setUpDocker"/>
+    </classes>
+ </test>
+<parameter name="execution" value="remote"></parameter>
+<parameter name="isHeadless" value="${isHeadless}"></parameter>
+<parameter name="browser" value="chrome"></parameter>
   <test name="LoginTest">
+  <parameter name="browser" value="chrome"></parameter>
     <classes>
       <class name="com.saucedemo.tests.LoginTest"/>
     </classes>
   </test> <!-- RegressionTest -->
   
-   <test name="CartTest">
+
+ <test name="CartTest">
+ <parameter name="browser" value="edge"></parameter>
     <classes>
       <class name="com.saucedemo.tests.CartTest"/>
     </classes>
-  </test> <!-- RegressionTest -->
+  </test>  <!-- RegressionTest -->
   
+ 
   <test name="SystemTest">
+  <parameter name="browser" value="chrome"></parameter>
     <classes>
       <class name="com.saucedemo.tests.SystemTest"/>
     </classes>
-  </test>
+  </test> <!-- RegressionTest -->
+  
+
 </suite> <!-- ParalleTestuite -->

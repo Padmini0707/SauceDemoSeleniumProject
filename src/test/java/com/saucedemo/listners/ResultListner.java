@@ -1,5 +1,9 @@
 package com.saucedemo.listners;
 
+import java.util.Arrays;
+
+import org.testng.ISuite;
+import org.testng.ISuiteListener;
 import org.testng.ITestContext;
 import org.testng.ITestListener;
 import org.testng.ITestResult;
@@ -7,47 +11,68 @@ import org.testng.ITestResult;
 import com.aventstack.extentreports.Status;
 import com.aventstack.extentreports.markuputils.ExtentColor;
 import com.aventstack.extentreports.markuputils.MarkupHelper;
+import com.saucedemo.config.DriverFactory;
 import com.saucedemo.tests.BaseTest;
 import com.saucedemo.utils.ExtentReporter;
 
-public class ResultListner extends BaseTest implements ITestListener{
+public class ResultListner extends BaseTest implements ITestListener,ISuiteListener{
+	
+	
 	@Override
-	public void onStart(ITestContext context) {
+	public void onStart(ISuite suite) {
 		// TODO Auto-generated method stub
-		reports=ExtentReporter.intializeReport();
-		setUpReport(reports);
+		ExtentReporter.intializeReport();
+	}
+	
+	@Override
+	public void onTestStart(ITestResult result) {
+		String testname=result.getMethod().getMethodName();
+		Object[] params=result.getParameters();
+		String uniqueId=testname+Arrays.toString(params);
+		
+		ITestContext context=result.getTestContext();
+		if (context.getAttribute(uniqueId) == null) {
+			System.out.println("Testcase Level "+ExtentReporter.intializeReport());
+			ExtentReporter.createTestcase(ExtentReporter.intializeReport(), result.getMethod().getMethodName());
+			context.setAttribute(uniqueId,true);
+		}
+			
 	}
 
 	@Override
 	public void onTestSuccess(ITestResult result) {
-		getTest().log(Status.PASS, MarkupHelper.createLabel(result.getName() + " : PASS", ExtentColor.GREEN));
+		ExtentReporter.getTest().log(Status.PASS, MarkupHelper.createLabel(result.getName() + " : PASS", ExtentColor.GREEN));
 		
 	}
 
 	@Override
 	public void onTestFailure(ITestResult result) {
-		test=getReport().createTest(result.getName() + "Testcase Failed");
-		setUpTest(test);
-		String snapshot=null;
-		snapshot=ExtentReporter.getScreenShot(getDriver(),result.getName());
-		getTest().addScreenCaptureFromPath(snapshot);
-		getTest().fail("Testcase failed due to error : "+result.getThrowable());
-		getTest().log(Status.FAIL, MarkupHelper.createLabel(result.getName()+" :FAIL", ExtentColor.RED));
+			String snapshot=null;
+			snapshot=ExtentReporter.getScreenShot(DriverFactory.getDriver(),result.getName());
+			System.out.println(snapshot);
+			ExtentReporter.getTest().addScreenCaptureFromPath(snapshot);
+			ExtentReporter.getTest().fail("Testcase failed due to error : "+result.getThrowable());
+			ExtentReporter.getTest().log(Status.FAIL, MarkupHelper.createLabel(result.getName()+" :FAIL", ExtentColor.RED));
+
+		
 		
 		
 	}
 
 	@Override
 	public void onTestSkipped(ITestResult result) {
-		getTest().log(Status.SKIP, MarkupHelper.createLabel(result.getName()+" : SKIP",ExtentColor.ORANGE));
+		 if (result.getMethod().getRetryAnalyzer(result) != null) {
+	        // This skip is due to retry, ignore
+	        return;
+	    }
+		ExtentReporter.getTest().log(Status.SKIP, MarkupHelper.createLabel(result.getName()+" : SKIP",ExtentColor.ORANGE));
 		
 	}
 
 	@Override
-	public void onFinish(ITestContext context) {
-		getTest().assignAuthor(System.getProperty("user.name"));
-		getTest().assignDevice(System.getProperty("os.name"));
-		getReport().flush();
+	public void onFinish(ISuite suite) {
+		System.out.println("End of report");
+		ExtentReporter.intializeReport().flush();
 	}
 
 }
