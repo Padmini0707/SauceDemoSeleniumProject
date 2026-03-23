@@ -29,6 +29,7 @@ public class SearchPage {
 	private By title=By.className("title");
 	//logout button
 	public void Logout() {
+		WebDriverWaitsUtils.ScrollandClick(driver,menuicon);
 		CommonPage.clicks(driver, menuicon);
 		WebDriverWaitsUtils.waitforButtonTobeInteractable(driver, logoutbutton);
 		CommonPage.clicks(driver, logoutbutton);

@@ -11,6 +11,7 @@ import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 
 import com.aventstack.extentreports.ExtentReports;
+import com.aventstack.extentreports.ExtentTest;
 import com.aventstack.extentreports.reporter.ExtentSparkReporter;
 import com.aventstack.extentreports.reporter.configuration.Theme;
 
@@ -20,21 +21,23 @@ public class ExtentReporter {
 	private static ExtentSparkReporter spark=null;
 	private static ExtentReports report=null;
 	
+	private static ThreadLocal<ExtentTest> extentTests=new ThreadLocal<>();
 	
 	public static ExtentReports intializeReport() {
-		spark=new ExtentSparkReporter(System.getProperty("user.dir")+reportFilePath);
-		report=new ExtentReports();
-		report.attachReporter(spark);
-		
-		report.setSystemInfo("Username", System.getProperty("user.name"));
-		report.setSystemInfo("OS", System.getProperty("os.name"));
-		report.setSystemInfo("DateTime", datetime);
-		
-		spark.config().setDocumentTitle("Sauce Demo Automation Report");
-		spark.config().setReportName("Sauce Demo Automation Report");
-		spark.config().setTheme(Theme.STANDARD);
-		spark.config().setTimeStampFormat(datetime);
-		
+		if(report==null) {
+			spark = new ExtentSparkReporter(System.getProperty("user.dir") + reportFilePath);
+			report = new ExtentReports();
+			report.attachReporter(spark);
+			report.setSystemInfo("Username", System.getProperty("user.name"));
+			report.setSystemInfo("OS", System.getProperty("os.name"));
+			report.setSystemInfo("DateTime", datetime);
+
+			spark.config().setDocumentTitle("Sauce Demo Automation Report");
+			spark.config().setReportName("Sauce Demo Automation Report");
+			spark.config().setTheme(Theme.STANDARD);
+			spark.config().setTimeStampFormat(datetime);
+			
+		}	
 		return report;
 	}
 	
@@ -54,5 +57,16 @@ public class ExtentReporter {
 		
 		return destPath;
 		
+	}
+	
+	
+	//threadlocal Test
+	
+	public static void createTestcase(ExtentReports reports, String name) {
+		extentTests.set(reports.createTest(name));//)
+	}
+	
+	public static ExtentTest getTest() {
+		return extentTests.get();
 	}
 }

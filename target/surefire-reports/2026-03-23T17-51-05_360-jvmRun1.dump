@@ -1,0 +1,153 @@
+# Created at 2026-03-23T17:55:29.275
+Exiting self fork JVM. Received SHUTDOWN command from Maven shutdown hook.
+Thread dump before exiting the process (8036@DESKTOP-8BMDQ4G):
+"main" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@21.0.6/java.lang.reflect.Type.getTypeName(Type.java:54)
+        at java.base@21.0.6/java.lang.reflect.Method.specificToGenericStringHeader(Method.java:493)
+        at java.base@21.0.6/java.lang.reflect.Executable.sharedToGenericString(Executable.java:162)
+        at java.base@21.0.6/java.lang.reflect.Method.toGenericString(Method.java:487)
+        at java.desktop@21.0.6/java.beans.MethodRef.set(MethodRef.java:46)
+        at java.desktop@21.0.6/java.beans.PropertyDescriptor.setReadMethod0(PropertyDescriptor.java:286)
+        at java.desktop@21.0.6/java.beans.PropertyDescriptor.<init>(PropertyDescriptor.java:159)
+        at java.desktop@21.0.6/java.beans.Introspector.getTargetPropertyInfo(Introspector.java:503)
+        at java.desktop@21.0.6/java.beans.Introspector.getBeanInfo(Introspector.java:448)
+        at java.desktop@21.0.6/java.beans.Introspector.getBeanInfo(Introspector.java:195)
+        at app//freemarker.ext.beans.ClassIntrospector.addBeanInfoToClassIntrospectionData(ClassIntrospector.java:332)
+        at app//freemarker.ext.beans.ClassIntrospector.createClassIntrospectionData(ClassIntrospector.java:296)
+        at app//freemarker.ext.beans.ClassIntrospector.get(ClassIntrospector.java:260)
+        at app//freemarker.ext.beans.BeanModel.<init>(BeanModel.java:111)
+        at app//freemarker.ext.beans.BeanModel.<init>(BeanModel.java:102)
+        at app//freemarker.ext.beans.StringModel.<init>(StringModel.java:56)
+        at app//freemarker.ext.beans.StringModel$1.create(StringModel.java:39)
+        at app//freemarker.ext.beans.BeansModelCache.create(BeansModelCache.java:72)
+        at app//freemarker.ext.util.ModelCache.getInstance(ModelCache.java:80)
+        at app//freemarker.ext.beans.BeansWrapper.wrap(BeansWrapper.java:939)
+        at app//freemarker.template.DefaultObjectWrapper.handleUnknownType(DefaultObjectWrapper.java:287)
+        at app//freemarker.template.DefaultObjectWrapper.wrap(DefaultObjectWrapper.java:255)
+        at app//freemarker.ext.beans.BeansWrapper.invokeMethod(BeansWrapper.java:1557)
+        at app//freemarker.ext.beans.BeanModel.invokeThroughDescriptor(BeanModel.java:233)
+        at app//freemarker.ext.beans.BeanModel.get(BeanModel.java:152)
+        at app//freemarker.core.Dot._eval(Dot.java:43)
+        at app//freemarker.core.Expression.eval(Expression.java:101)
+        at app//freemarker.core.Dot._eval(Dot.java:41)
+        at app//freemarker.core.Expression.eval(Expression.java:101)
+        at app//freemarker.core.EvalUtil.compare(EvalUtil.java:113)
+        at app//freemarker.core.ComparisonExpression.evalToBoolean(ComparisonExpression.java:78)
+        at app//freemarker.core.ConditionalBlock.accept(ConditionalBlock.java:48)
+        at app//freemarker.core.Environment.visit(Environment.java:335)
+        at app//freemarker.core.Environment.visit(Environment.java:341)
+        at app//freemarker.core.Environment.include(Environment.java:3104)
+        at app//freemarker.core.Include.accept(Include.java:171)
+        at app//freemarker.core.Environment.visit(Environment.java:335)
+        at app//freemarker.core.Environment.visit(Environment.java:341)
+        at app//freemarker.core.Environment.process(Environment.java:314)
+        at app//freemarker.template.Template.process(Template.java:383)
+        at app//com.aventstack.extentreports.templating.FreemarkerTemplate.processTemplate(FreemarkerTemplate.java:51)
+        at app//com.aventstack.extentreports.templating.FreemarkerTemplate.getSource(FreemarkerTemplate.java:39)
+        at app//com.aventstack.extentreports.templating.FreemarkerTemplate.writeTemplate(FreemarkerTemplate.java:44)
+        at app//com.aventstack.extentreports.reporter.AbstractFileReporter.processTemplate(AbstractFileReporter.java:74)
+        at app//com.aventstack.extentreports.reporter.ExtentSparkReporter.flush(ExtentSparkReporter.java:149)
+        at app//com.aventstack.extentreports.reporter.ExtentSparkReporter$1.onNext(ExtentSparkReporter.java:121)
+        at app//com.aventstack.extentreports.reporter.ExtentSparkReporter$1.onNext(ExtentSparkReporter.java:113)
+        at app//io.reactivex.rxjava3.subjects.PublishSubject$PublishDisposable.onNext(PublishSubject.java:310)
+        at app//io.reactivex.rxjava3.subjects.PublishSubject.onNext(PublishSubject.java:226)
+        at app//com.aventstack.extentreports.ReactiveSubject.onFlush(ReactiveSubject.java:83)
+        at app//com.aventstack.extentreports.AbstractProcessor.onFlush(AbstractProcessor.java:96)
+        at app//com.aventstack.extentreports.ExtentReports.flush(ExtentReports.java:279)
+        at app//com.saucedemo.listners.ResultListner.onFinish(ResultListner.java:75)
+        at app//org.testng.SuiteRunner.invokeListeners(SuiteRunner.java:269)
+        at app//org.testng.SuiteRunner.run(SuiteRunner.java:332)
+        at app//org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+        at app//org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+        at app//org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+        at app//org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+        at app//org.testng.TestNG.runSuites(TestNG.java:1099)
+        at app//org.testng.TestNG.run(TestNG.java:1067)
+        at app//org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+        at app//org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+        at app//org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+        at app//org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+        at app//org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+        at app//org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+        at app//org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+"Reference Handler" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@21.0.6/java.lang.ref.Reference.waitForReferencePendingList(Native Method)
+        at java.base@21.0.6/java.lang.ref.Reference.processPendingReferences(Reference.java:246)
+        at java.base@21.0.6/java.lang.ref.Reference$ReferenceHandler.run(Reference.java:208)
+
+"Finalizer" 
+   java.lang.Thread.State: WAITING
+        at java.base@21.0.6/java.lang.Object.wait0(Native Method)
+        at java.base@21.0.6/java.lang.Object.wait(Object.java:366)
+        at java.base@21.0.6/java.lang.Object.wait(Object.java:339)
+        at java.base@21.0.6/java.lang.ref.NativeReferenceQueue.await(NativeReferenceQueue.java:48)
+        at java.base@21.0.6/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:158)
+        at java.base@21.0.6/java.lang.ref.NativeReferenceQueue.remove(NativeReferenceQueue.java:89)
+        at java.base@21.0.6/java.lang.ref.Finalizer$FinalizerThread.run(Finalizer.java:173)
+
+"Signal Dispatcher" 
+   java.lang.Thread.State: RUNNABLE
+
+"Attach Listener" 
+   java.lang.Thread.State: RUNNABLE
+
+"Notification Thread" 
+   java.lang.Thread.State: RUNNABLE
+
+"Common-Cleaner" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@21.0.6/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@21.0.6/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+        at java.base@21.0.6/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1852)
+        at java.base@21.0.6/java.lang.ref.ReferenceQueue.await(ReferenceQueue.java:71)
+        at java.base@21.0.6/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:143)
+        at java.base@21.0.6/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:218)
+        at java.base@21.0.6/jdk.internal.ref.CleanerImpl.run(CleanerImpl.java:140)
+        at java.base@21.0.6/java.lang.Thread.runWith(Thread.java:1596)
+        at java.base@21.0.6/java.lang.Thread.run(Thread.java:1583)
+        at java.base@21.0.6/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:186)
+
+"surefire-forkedjvm-stream-flusher" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@21.0.6/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@21.0.6/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+        at java.base@21.0.6/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1763)
+        at java.base@21.0.6/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1182)
+        at java.base@21.0.6/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
+        at java.base@21.0.6/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
+        at java.base@21.0.6/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
+        at java.base@21.0.6/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+        at java.base@21.0.6/java.lang.Thread.runWith(Thread.java:1596)
+        at java.base@21.0.6/java.lang.Thread.run(Thread.java:1583)
+
+"surefire-forkedjvm-command-thread" 
+   java.lang.Thread.State: RUNNABLE
+        at java.management@21.0.6/sun.management.ThreadImpl.getThreadInfo1(Native Method)
+        at java.management@21.0.6/sun.management.ThreadImpl.getThreadInfo(ThreadImpl.java:187)
+        at app//org.apache.maven.surefire.booter.ForkedBooter.generateThreadDump(ForkedBooter.java:579)
+        at app//org.apache.maven.surefire.booter.ForkedBooter.access$600(ForkedBooter.java:79)
+        at app//org.apache.maven.surefire.booter.ForkedBooter$4.update(ForkedBooter.java:315)
+        at app//org.apache.maven.surefire.booter.CommandReader$CommandRunnable.callListeners(CommandReader.java:357)
+        at app//org.apache.maven.surefire.booter.CommandReader$CommandRunnable.exitByConfiguration(CommandReader.java:367)
+        at app//org.apache.maven.surefire.booter.CommandReader$CommandRunnable.run(CommandReader.java:330)
+        at java.base@21.0.6/java.lang.Thread.runWith(Thread.java:1596)
+        at java.base@21.0.6/java.lang.Thread.run(Thread.java:1583)
+
+"CompletableFutureDelayScheduler" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@21.0.6/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@21.0.6/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+        at java.base@21.0.6/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1763)
+        at java.base@21.0.6/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1182)
+        at java.base@21.0.6/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
+        at java.base@21.0.6/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1070)
+        at java.base@21.0.6/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
+        at java.base@21.0.6/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+        at java.base@21.0.6/java.lang.Thread.runWith(Thread.java:1596)
+        at java.base@21.0.6/java.lang.Thread.run(Thread.java:1583)
+
+
+

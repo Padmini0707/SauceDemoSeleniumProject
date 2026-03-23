@@ -1,15 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
-  <test thread-count="5" name="Default test(failed)">
+<suite thread-count="2" parallel="tests" name="Failed suite [RegressionTestuite]">
+  <parameter name="execution" value="local"/>
+  <parameter name="browser" value="chrome"/>
+  <listeners>
+    <listener class-name="com.saucedemo.listners.ResultListner"/>
+    <listener class-name="com.saucedemo.listners.RetryTransform"/>
+  </listeners>
+  <test thread-count="2" parallel="tests" name="SystemTest(failed)">
+    <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="com.saucedemo.tests.LoginTest">
+      <class name="com.saucedemo.tests.SystemTest">
         <methods>
+          <include name="negativeOrderPlaceTestcase" invocation-numbers="0"/>
           <include name="setupBrowser"/>
+          <include name="logout"/>
           <include name="tearDown"/>
-          <include name="logintoApplication" invocation-numbers="4 5"/>
+          <include name="EndToEndTest" invocation-numbers="1"/>
         </methods>
-      </class> <!-- com.saucedemo.tests.LoginTest -->
+      </class> <!-- com.saucedemo.tests.SystemTest -->
     </classes>
-  </test> <!-- Default test(failed) -->
-</suite> <!-- Failed suite [Default suite] -->
+  </test> <!-- SystemTest(failed) -->
+</suite> <!-- Failed suite [RegressionTestuite] -->
