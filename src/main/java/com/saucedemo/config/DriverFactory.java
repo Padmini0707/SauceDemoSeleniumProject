@@ -48,7 +48,7 @@ public class DriverFactory {
 				
 			}
 			
-			else if(browser.equalsIgnoreCase("edge")) {
+			else if(browser.equalsIgnoreCase("MicrosoftEdge")) {
 				
 				EdgeOptions options=new EdgeOptions();
 				if(headlessProp) {

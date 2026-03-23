@@ -23,7 +23,7 @@
   
 
  <test name="CartTest">
- <parameter name="browser" value="edge"></parameter>
+ <parameter name="browser" value="MicrosoftEdge"></parameter>
     <classes>
       <class name="com.saucedemo.tests.CartTest"/>
     </classes>
